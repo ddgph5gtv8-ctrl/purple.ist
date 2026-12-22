@@ -6,7 +6,6 @@ import { motion } from 'motion/react';
 import { ArrowRight, X } from 'lucide-react';
 
 import { Badge } from '@/components/ui/badge';
-import { Heading } from '@/components/ui/heading';
 
 type MediaItem = {
   title: string;
@@ -29,6 +28,13 @@ type MediaImageProps = {
   className: string;
   fallbackClassName: string;
 };
+
+const eyebrowClassName =
+  'font-heading text-[11px] font-semibold leading-[1.4] uppercase tracking-[0.14em]';
+const sectionHeadingClassName =
+  'font-heading text-2xl font-semibold leading-tight tracking-[-0.03em] text-white sm:text-3xl md:text-4xl';
+const cardHeadingClassName =
+  'font-heading text-lg font-semibold leading-snug tracking-[-0.02em] text-white md:text-xl';
 
 function MediaImage({ src, alt, className, fallbackClassName }: MediaImageProps) {
   const [hasError, setHasError] = useState(false);
@@ -141,10 +147,12 @@ export function MediaPrPage() {
             transition={{ duration: 0.55, ease: 'easeOut' }}
             className="max-w-4xl"
           >
-            <Badge variant="primary">PR & MEDYA</Badge>
-            <Heading as="h1" level="h1" className="mt-5 text-balance text-white">
+            <Badge variant="primary" className={eyebrowClassName}>
+              PR & MEDYA
+            </Badge>
+            <h2 className={`${sectionHeadingClassName} mt-5`}>
               PR & Medya
-            </Heading>
+            </h2>
             <p className="mt-5 text-lg leading-8 text-zinc-400">
               Markaların görünürlüğünü güçlendiren medya ilişkileri, basın çalışmaları, lider iletişimi ve etkinlik PR süreçlerinden seçilmiş medya yansımaları.
             </p>
@@ -156,8 +164,8 @@ export function MediaPrPage() {
             transition={{ duration: 0.6, delay: 0.08, ease: 'easeOut' }}
             className="mt-14 rounded-[2rem] border border-white/10 bg-[#0b0b0b] p-8 shadow-[0_24px_70px_rgba(0,0,0,0.35)] md:p-10"
           >
-            <p className="text-[11px] uppercase tracking-[0.32em] text-zinc-500">MEDIA ARCHIVE</p>
-            <h2 className="mt-4 max-w-3xl text-3xl font-semibold tracking-[-0.04em] text-white md:text-5xl">
+            <p className={`${eyebrowClassName} text-zinc-500`}>MEDIA ARCHIVE</p>
+            <h2 className={`${sectionHeadingClassName} mt-4 max-w-3xl`}>
               Görünürlüğün ötesinde, doğru hikâyenin doğru yerde görünmesini sağlıyoruz.
             </h2>
             <p className="mt-5 max-w-2xl text-base leading-7 text-zinc-400">
@@ -177,10 +185,10 @@ export function MediaPrPage() {
               >
                 <div className="mb-8 flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
                   <div>
-                    <p className="text-[11px] uppercase tracking-[0.32em] text-zinc-500">Medya Arşivi</p>
-                    <Heading as="h2" level="h2" className="mt-3 text-white">
+                    <p className={`${eyebrowClassName} text-zinc-500`}>Medya Arşivi</p>
+                    <h2 className={`${sectionHeadingClassName} mt-3`}>
                       {group.title}
-                    </Heading>
+                    </h2>
                   </div>
                   <p className="max-w-xl text-sm leading-6 text-zinc-400">{group.description}</p>
                 </div>
@@ -202,14 +210,14 @@ export function MediaPrPage() {
                         />
                         <div className="absolute inset-x-0 top-0 h-20 bg-gradient-to-b from-black/10 to-transparent" />
                         <div className="absolute inset-x-0 bottom-0 flex items-center justify-between bg-gradient-to-t from-black/60 to-transparent p-3 text-white">
-                          <span className="text-[10px] uppercase tracking-[0.22em] text-white/85">{item.organization}</span>
+                          <span className={`${eyebrowClassName} text-white/85`}>{item.organization}</span>
                           <ArrowRight className="h-4 w-4" />
                         </div>
                       </div>
 
                       <div className="p-4">
-                        <p className="text-[10px] uppercase tracking-[0.22em] text-zinc-500">{group.title}</p>
-                        <h3 className="mt-2 text-base font-medium tracking-[-0.02em] text-white">{item.title}</h3>
+                        <p className={`${eyebrowClassName} text-zinc-500`}>{group.title}</p>
+                        <h3 className={`${cardHeadingClassName} mt-2`}>{item.title}</h3>
                         <p className="mt-2 text-sm leading-5 text-zinc-400">{item.description}</p>
                       </div>
                     </button>
@@ -227,10 +235,10 @@ export function MediaPrPage() {
             className="mt-24 border-t border-white/10 pt-14"
           >
             <div className="mx-auto max-w-3xl text-center">
-              <p className="text-[11px] uppercase tracking-[0.32em] text-zinc-500">İletişim</p>
-              <Heading as="h2" level="h2" className="mt-4 text-white">
+              <p className={`${eyebrowClassName} text-zinc-500`}>İletişim</p>
+              <h2 className={`${sectionHeadingClassName} mt-4`}>
                 Markanızın hikâyesini birlikte görünür kılalım.
-              </Heading>
+              </h2>
               <Link
                 href="/contact"
                 className="mt-8 inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-medium text-[#050505] transition-colors hover:bg-zinc-200"
@@ -269,8 +277,10 @@ export function MediaPrPage() {
             </div>
 
             <div className="border-t border-zinc-200 px-5 py-4">
-              <p className="text-[10px] uppercase tracking-[0.24em] text-zinc-500">{selected.organization}</p>
-              <h3 className="mt-2 text-lg font-medium tracking-[-0.02em] text-zinc-900">{selected.title}</h3>
+              <p className={`${eyebrowClassName} text-zinc-500`}>{selected.organization}</p>
+              <h2 className="mt-2 font-heading text-xl font-semibold leading-snug tracking-[-0.02em] text-zinc-900">
+                {selected.title}
+              </h2>
             </div>
           </div>
         </div>

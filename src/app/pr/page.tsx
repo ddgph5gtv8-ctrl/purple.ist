@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 
 import { Footer } from '@/components/layout/Footer';
 import { Header } from '@/components/layout/Header';
+import { Heading } from '@/components/ui/heading';
 import { MediaPrPage } from '@/features/pr-media/MediaPrPage';
 
 export const metadata: Metadata = {
@@ -32,9 +33,9 @@ export default function PrMediaPage() {
       <main className="bg-[#050505] text-white">
         <section className="mx-auto max-w-7xl px-6 pb-10 pt-20 sm:px-8 lg:px-8">
           <div className="max-w-3xl">
-            <p className="text-3xl font-semibold tracking-[-0.04em] text-white sm:text-4xl">
+            <Heading as="h1" level="h1" className="font-heading text-balance text-white lg:text-5xl">
               PR ajansı olarak marka görünürlüğünü güçlendiriyoruz
-            </p>
+            </Heading>
             <p className="mt-5 max-w-2xl text-lg leading-8 text-zinc-400">
               Medya ilişkileri, kurumsal anlatı ve güven inşa eden iletişim, markaların görünürlüğünü yalnızca haberlerde değil,
               zihinde de kalıcı hale getirir. Purple olarak PR ajansı yaklaşımıyla markanızın doğru kişiler tarafından doğru zamanda
