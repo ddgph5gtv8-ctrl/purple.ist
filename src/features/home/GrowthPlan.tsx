@@ -59,7 +59,11 @@ const plans = [
   },
 ];
 
-export function GrowthPlan() {
+type GrowthPlanProps = {
+  headingAs?: 'h1' | 'h2';
+};
+
+export function GrowthPlan({ headingAs = 'h2' }: GrowthPlanProps) {
   return (
     <Section id="growth-plan" className="bg-[#050505] text-white">
       <div className="mx-auto flex max-w-7xl flex-col gap-12 px-6 sm:px-8 lg:px-8">
@@ -71,7 +75,7 @@ export function GrowthPlan() {
           className="max-w-3xl"
         >
           <Badge variant="primary">BÜYÜME PLANI</Badge>
-          <Heading as="h2" level="h2" className="mt-5 text-balance">
+          <Heading as={headingAs} level="h2" className="mt-5 text-balance">
             Size Uygun Büyüme Planı
           </Heading>
           <p className="mt-5 max-w-2xl text-lg leading-8 text-zinc-400">
