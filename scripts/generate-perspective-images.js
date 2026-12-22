@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-require-imports */
 const fs = require('fs');
 const path = require('path');
 const sharp = require('sharp');
@@ -24,7 +25,7 @@ const palette = {
 
 async function render(svg, file) {
   await sharp(Buffer.from(svg))
-    .jpeg({ quality: 92, mozjpeg: true })
+    .png()
     .toFile(path.join(OUT_DIR, file));
 }
 
@@ -316,8 +317,8 @@ const fairSvg = `
 `;
 
 (async () => {
-  await render(prSvg, 'pr-geo.jpg');
-  await render(creativeSvg, 'kreatif-marka.jpg');
-  await render(fairSvg, 'fuar-marka-deneyimi.jpg');
+  await render(prSvg, 'pr-geo.png');
+  await render(creativeSvg, 'kreatif-marka.png');
+  await render(fairSvg, 'fuar-marka-deneyimi.png');
   console.log('Generated new programmatic perspective covers.');
 })();

@@ -1,9 +1,31 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ArrowRight, Brain, Compass, Crown, Mic, Shield, Store } from 'lucide-react';
+import { ArrowRight, Brain, Compass, Crown, Mic, Shield, Sparkles, Store } from 'lucide-react';
 
 import { Section } from '@/components/shared/Section';
 import { Badge } from '@/components/ui/badge';
 import { Heading } from '@/components/ui/heading';
+
+export const metadata: Metadata = {
+  title: 'Hizmetler | PR ve İletişim Ajansı',
+  description:
+    'Purple; kurumsal PR, marka stratejisi, CEO iletişimi, dijital büyüme, savunma sanayi iletişimi ve fuar deneyimi alanlarında stratejik iletişim hizmetleri sunar.',
+  alternates: { canonical: '/hizmetler' },
+  openGraph: {
+    title: 'Hizmetler | PR ve İletişim Ajansı',
+    description:
+      'Purple; kurumsal PR, marka stratejisi, CEO iletişimi, dijital büyüme, savunma sanayi iletişimi ve fuar deneyimi alanlarında stratejik iletişim hizmetleri sunar.',
+    url: 'https://purple.ist/hizmetler',
+    images: [{ url: '/images/og-image.png', width: 1200, height: 630, alt: 'Hizmetler | Purple' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Hizmetler | PR ve İletişim Ajansı',
+    description:
+      'Purple; kurumsal PR, marka stratejisi, CEO iletişimi, dijital büyüme, savunma sanayi iletişimi ve fuar deneyimi alanlarında stratejik iletişim hizmetleri sunar.',
+    images: ['/images/og-image.png'],
+  },
+};
 
 const services = [
   {
@@ -42,6 +64,12 @@ const services = [
     href: '/hizmetler/dijital-buyume',
     icon: Brain,
   },
+  {
+    title: 'Yaratıcı İçerik',
+    description: 'Marka anlatısını, içerik stratejisini ve çoklu format üretimini tek bir sistemde buluşturuyoruz.',
+    href: '/hizmetler/yaratici-icerik',
+    icon: Sparkles,
+  },
 ];
 
 export default function HizmetlerPage() {
@@ -58,7 +86,7 @@ export default function HizmetlerPage() {
           </p>
 
           <div className="mt-14 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
-            {services.map((service, index) => {
+            {services.map((service) => {
               const Icon = service.icon;
 
               return (

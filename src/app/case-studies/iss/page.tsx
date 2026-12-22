@@ -13,6 +13,7 @@ export const metadata: Metadata = {
     title: 'ISS - Kurumsal İletişim ve İşveren Markası Yönetimi | Purple',
     description:
       'ISS için PR ve medya ilişkileri, kurumsal iletişim, reklam ve işveren markası çalışmalarını entegre biçimde yönettiğimiz uzun vadeli iş ortaklığı.',
+    url: 'https://purple.ist/case-studies/iss',
     images: [{ url: '/images/projects/iss/iss-secretcv-odul.png', width: 1200, height: 630, alt: 'ISS işveren markası ilan çalışması' }],
   },
   twitter: {
@@ -28,8 +29,8 @@ const caseStudyJsonLd = {
   '@type': 'Article',
   headline: 'ISS - Kurumsal İletişim ve İşveren Markası Yönetimi',
   description: 'ISS ile PR, kurumsal iletişim, reklam, sosyal medya, kreatif tasarım ve işveren markası alanlarında yürüttüğümüz uzun soluklu iletişim ortaklığı.',
-  author: { '@type': 'Organization', name: 'PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.', url: 'https://purple.ist' },
-  publisher: { '@type': 'Organization', name: 'Purple', logo: { '@type': 'ImageObject', url: 'https://purple.ist/images/purple-logo.png' } },
+  author: { '@type': 'Organization', '@id': 'https://purple.ist/#organization', name: 'Purple', legalName: 'PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.', url: 'https://purple.ist' },
+  publisher: { '@type': 'Organization', '@id': 'https://purple.ist/#organization', name: 'Purple', legalName: 'PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.', logo: { '@type': 'ImageObject', url: 'https://purple.ist/images/purple-logo.png' } },
   image: 'https://purple.ist/images/projects/iss/iss-secretcv-odul.png',
   url: 'https://purple.ist/case-studies/iss',
 };

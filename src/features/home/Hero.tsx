@@ -29,11 +29,27 @@ export function Hero() {
               <span className="text-[color:var(--color-accent)]">etkisini</span> büyütüyoruz.
             </h1>
 
-            <p
-              className="mt-8 max-w-2xl text-lg leading-8 text-zinc-400 sm:mt-10 sm:text-xl"
-            >
-              Stratejik iletişim, PR, AI destekli yaratıcı üretim ve dijital deneyim ile markaların güven kazanmasına ve sürdürülebilir büyümesine katkı sağlıyoruz.
-            </p>
+            <div className="mt-8 max-w-3xl sm:mt-10">
+              <h2 className="text-2xl font-semibold tracking-[-0.04em] text-white sm:text-3xl">
+                Reklam ajansı ve kurumsal iletişim çözümleri
+              </h2>
+              <p className="mt-4 max-w-2xl text-base leading-8 text-zinc-300 sm:text-lg">
+                Purple olarak reklam, kurumsal iletişim ve PR stratejilerini tek bir çatı altında planlayarak markanın
+                güvenini, görünürlüğünü ve etkisini sürdürülebilir biçimde büyütüyoruz.
+              </p>
+            </div>
+
+            <div className="mt-8 flex flex-wrap gap-3 text-sm text-zinc-300">
+              <a href="/hizmetler/kurumsal-iletisim" className="rounded-full border border-white/15 bg-white/5 px-4 py-2 hover:border-white/30 hover:text-white">
+                Kurumsal iletişim
+              </a>
+              <a href="/pr" className="rounded-full border border-white/15 bg-white/5 px-4 py-2 hover:border-white/30 hover:text-white">
+                PR ajansı
+              </a>
+              <a href="/hizmetler/stand-deneyim-tasarimi" className="rounded-full border border-white/15 bg-white/5 px-4 py-2 hover:border-white/30 hover:text-white">
+                Fuar standı tasarımı
+              </a>
+            </div>
 
             <div className="mt-10 flex flex-col gap-3 sm:flex-row">
               <Link

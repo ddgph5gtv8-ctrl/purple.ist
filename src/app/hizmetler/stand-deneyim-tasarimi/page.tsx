@@ -4,7 +4,7 @@ import { AssetImage } from '@/components/shared/AssetImage';
 import { Section } from '@/components/shared/Section';
 import { Badge } from '@/components/ui/badge';
 import { Heading } from '@/components/ui/heading';
-import { ServicePageTemplate, type ServicePageData } from '@/features/service/ServicePageTemplate';
+import { FinalCTA, ServicePageTemplate, type ServicePageData } from '@/features/service/ServicePageTemplate';
 
 export const metadata: Metadata = {
   title: 'Stand ve Deneyim Tasarımı – Fuar ve Etkinlik Tasarımı',
@@ -13,14 +13,14 @@ export const metadata: Metadata = {
   alternates: { canonical: '/hizmetler/stand-deneyim-tasarimi' },
   openGraph: {
     title: 'Stand ve Deneyim Tasarımı | Purple İletişim',
-    description: 'Fuar stanları, lansmanlar ve marka deneyimleri için premium tasarım ve iletişim.',
+    description:     'Fuar standları, lansmanlar ve marka deneyimleri için premium tasarım ve iletişim.',
     url: 'https://purple.ist/hizmetler/stand-deneyim-tasarimi',
     images: [{ url: '/images/og-image.png', width: 1200, height: 630, alt: 'Stand ve Deneyim Tasarımı | Purple' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Stand ve Deneyim Tasarımı | Purple İletişim',
-    description: 'Fuar stanları, lansmanlar ve marka deneyimleri için premium tasarım ve iletişim.',
+    description: 'Fuar standları, lansmanlar ve marka deneyimleri için premium tasarım ve iletişim.',
     images: ['/images/og-image.png'],
   },
 };
@@ -29,7 +29,7 @@ const serviceJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Service',
   name: 'Stand ve Deneyim Tasarımı',
-  provider: { '@type': 'Organization', name: 'PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.', url: 'https://purple.ist' },
+  provider: { '@type': 'Organization', '@id': 'https://purple.ist/#organization', name: 'Purple', legalName: 'PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.', url: 'https://purple.ist' },
   description: 'Uluslararası fuarlar ve kurumsal etkinlikler için stand tasarımı ve marka deneyimi.',
   areaServed: ['TR', 'Worldwide'],
   serviceType: 'Exhibition Stand & Brand Experience Design',
@@ -48,33 +48,37 @@ const data: ServicePageData = {
   },
   approach: [
     {
-      title: 'Strateji ve Hedef Belirleme',
-      description: 'Fuarın veya etkinliğin hedefleri nelerdir? Kimlerle görüşülecek, hangi mesajlar iletilecek, ne tür bir deneyim yaratılacak? Bu sorular cevaplanmadan tasarım sürecine başlamıyoruz.',
+      title: 'Fuar standı tasarımı ve anahtar teslim stand projeleri',
+      description: 'Fuar standı tasarımı, yalnızca alan düzeni değil; markanın müşterilerle buluştuğu en güçlü iletişim alanıdır. Purple, tasarım ve üretim süreçlerini uyumlu şekilde yöneterek fuar standı projelerinde stratejik ve etkili çözümler sunar.',
     },
     {
-      title: 'Konsept Geliştirme ve Tasarım',
-      description: 'Marka kimliği, strateji ve mekân dinamikleriyle uyumlu bir stand ve deneyim konsepti geliştiriyoruz. 3D görselleştirme ve detaylı planlamayla her öğeyi önceden test ediyoruz.',
+      title: 'Stand tasarımı, üretim ve kurulum tek akışta yönetilir',
+      description: 'Fuar standı deneyimi; konsept, tasarım, malzeme seçimi, üretim, kurulum ve saha yönetimini tek bir akışta gerektirir. Stand tasarımı, stand üretimi ve kurulumu birbirinden bağımsız düşünülemez. Bu süreçlerin her adımı birlikte planlanır ve yönetilir.',
     },
     {
-      title: 'Üretim ve Uygulama Yönetimi',
-      description: 'Tasarımdan üretime, nakliyeden kuruluma kadar tüm süreci koordine ediyoruz. Uluslararası fuarlarda lojistik ve yerel regülasyonları da yönetiyoruz.',
+      title: 'Projelendirme ve tasarım',
+      description: 'Fuar hedefleri, ziyaretçi profili, marka anlatısı ve alan dinamikleri birlikte değerlendirilerek konsept ve mekân planlaması oluşturulur. Her ayrıntı, marka profilini ve satış hedefini destekleyecek şekilde tasarlanır.',
     },
     {
-      title: 'Etkinlik İletişimi ve Takip',
-      description: 'Fuar öncesi davet iletişimi, etkinlik sırasında sosyal medya ve medya ilişkileri, sonrasında ise lead takibi ve içerik üretimiyle iletişim sürekliliğini sağlıyoruz.',
+      title: 'Stand üretimi, lojistik ve saha koordinasyonu',
+      description: 'Tasarımdan üretime, nakliyeden sahada uygulamaya kadar tüm süreç tek sorumlu ekiple yönetilir. Yurt içi ve yurt dışı fuar projelerinde lojistik, üretim takvimi ve saha koordinasyonu birlikte planlanır.',
+    },
+    {
+      title: 'Kurulum ve anahtar teslim uygulama',
+      description: 'Fuara kısa sürede hazır hale gelmek için kurulum, saha kontrolü ve anahtar teslim teslimat yönetimi titizlikle koordinasyonla gerçekleştirilir. Proje tamamlandıktan sonra standın operasyonel ve görsel performansı da izlenir.',
     },
   ],
   capabilities: [
-    'Fuar Stand Konsepti ve Tasarımı',
+    'Projelendirme ve Tasarım',
+    'Stand Üretimi',
+    'Lojistik ve Saha Koordinasyonu',
+    'Kurulum ve Anahtar Teslim Uygulama',
     '3D Görselleştirme ve Maketi',
-    'Stand Üretimi ve Kurulumu',
+    'Fuar Stand Konsepti ve Tasarımı',
+    'Yurt içi ve Yurt dışı Fuar Projeleri',
     'LED Ekran ve Dijital Entegrasyon',
     'Lansman Etkinliği Tasarımı',
     'Kurumsal Etkinlik Organizasyonu',
-    'Fuar İletişim Stratejisi',
-    'Davet ve Katılımcı İletişimi',
-    'Etkinlik Sonrası İçerik Üretimi',
-    'Uluslararası Fuar Lojistiği',
   ],
   whyPurple: [
     {
@@ -94,7 +98,6 @@ const data: ServicePageData = {
       description: 'Her fuar için sıfırdan başlamak yerine, önceki projelerden öğrendiklerimizi yeni projelere aktarıyoruz. Bu, hem kaliteyi artırır hem maliyetleri optimize eder.',
     },
   ],
-  relatedCaseStudies: [],
 };
 
 const selectedStandWorks = [
@@ -164,13 +167,19 @@ const selectedStandWorks = [
     image: '/images/projects/huglu/huglu-shotshow-abd.png',
     description: 'ABD fuar ortamında tanınan bir stand deneyimi; marka görünürlüğü ve alan akışı üzerine kurulu yaklaşım.',
   },
+  {
+    title: 'Derya Arms – Saha Fuarı Stand Tasarımı',
+    label: 'Derya Arms',
+    image: '/images/projects/derya-arms/derya-arms-saha-fuari-stand.png',
+    description: 'Derya Arms için fuar sahasında tasarlanan stand deneyimi.',
+  },
 ];
 
 export default function StandDeneyimTasarimiPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }} />
-      <ServicePageTemplate data={data} />
+      <ServicePageTemplate data={data} showFinalCTA={false} />
 
       <Section className="border-t border-white/10 bg-[#050505]">
         <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-8">
@@ -187,20 +196,22 @@ export default function StandDeneyimTasarimiPage() {
           <div className="mt-10 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
             {selectedStandWorks.map((work) => {
               const isStandardizedCard = ['Fuar Standı', 'Stand Tasarımı', 'Yapım Aşaması'].includes(work.title);
+              const isDeryaArmsCard = work.label === 'Derya Arms';
 
               return (
                 <div
                   key={work.image}
                   className="group overflow-hidden rounded-[1.5rem] border border-white/10 bg-[#0d0d0d] shadow-[0_12px_35px_rgba(0,0,0,0.24)]"
                 >
-                  <div className={`relative overflow-hidden bg-[#0f0f0f] ${isStandardizedCard ? 'aspect-[4/3]' : ''}`}>
+                  <div className={`relative overflow-hidden bg-[#0f0f0f] ${isStandardizedCard ? 'aspect-[4/3]' : isDeryaArmsCard ? 'aspect-[4/5]' : ''}`}>
                     <AssetImage
                       src={work.image}
                       alt={work.title}
                       width={1200}
                       height={800}
                       quality={80}
-                      className={`${isStandardizedCard ? 'h-full w-full object-cover' : 'w-full object-contain'} transition-transform duration-500 group-hover:scale-[1.02]`}
+                      unoptimized={isDeryaArmsCard}
+                      className={`${isStandardizedCard ? 'h-full w-full object-cover' : isDeryaArmsCard ? 'h-full w-full object-contain' : 'w-full object-contain'} transition-transform duration-500 group-hover:scale-[1.02]`}
                     />
                   </div>
 
@@ -258,6 +269,7 @@ export default function StandDeneyimTasarimiPage() {
           </div>
         </div>
       </Section>
+      <FinalCTA cta={data.hero.cta} />
     </>
   );
 }

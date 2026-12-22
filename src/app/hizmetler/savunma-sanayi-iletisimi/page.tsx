@@ -3,20 +3,20 @@ import type { Metadata } from 'next';
 import { ServicePageTemplate, type ServicePageData } from '@/features/service/ServicePageTemplate';
 
 export const metadata: Metadata = {
-  title: 'Savunma Sanayi İletişimi – B2B ve Uluslararası İletişim Stratejisi',
+  title: 'Savunma Sanayii İletişimi ve PR Ajansı',
   description:
-    'Savunma sanayi markaları için uluslararası iletişim, fuar yönetimi, B2B büyüme stratejileri ve kurumsal PR. Purple, sektörün güvendiği iletişim danışmanıdır.',
+    'Savunma sanayii şirketleri için stratejik iletişim, kurumsal PR, medya ilişkileri ve uluslararası fuar yönetimi. Purple.ist ile tanışın.',
   alternates: { canonical: '/hizmetler/savunma-sanayi-iletisimi' },
   openGraph: {
-    title: 'Savunma Sanayi İletişimi | Purple İletişim',
-    description: 'Savunma sektörü için uluslararası iletişim, fuar yönetimi ve B2B büyüme stratejileri.',
+    title: 'Savunma Sanayi İletişimi | Purple',
+    description: 'Savunma sanayi markaları için uluslararası iletişim, fuar yönetimi ve B2B büyüme stratejileri.',
     url: 'https://purple.ist/hizmetler/savunma-sanayi-iletisimi',
     images: [{ url: '/images/og-image.png', width: 1200, height: 630, alt: 'Savunma Sanayi İletişimi | Purple' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Savunma Sanayi İletişimi | Purple İletişim',
-    description: 'Savunma sektörü için uluslararası iletişim, fuar yönetimi ve B2B büyüme stratejileri.',
+    title: 'Savunma Sanayi İletişimi | Purple',
+    description: 'Savunma sanayi markaları için uluslararası iletişim, fuar yönetimi ve B2B büyüme stratejileri.',
     images: ['/images/og-image.png'],
   },
 };
@@ -25,7 +25,7 @@ const serviceJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Service',
   name: 'Savunma Sanayi İletişimi',
-  provider: { '@type': 'Organization', name: 'PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.', url: 'https://purple.ist' },
+  provider: { '@type': 'Organization', '@id': 'https://purple.ist/#organization', name: 'Purple', legalName: 'PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.', url: 'https://purple.ist' },
   description: 'Savunma sanayi markaları için uluslararası iletişim, fuar yönetimi ve B2B büyüme stratejileri.',
   areaServed: ['TR', 'Worldwide'],
   serviceType: 'Defense Industry Communications',
@@ -40,23 +40,23 @@ const data: ServicePageData = {
   },
   about: {
     headline: 'Savunma sanayi iletişimi neden farklıdır?',
-    body: 'Savunma sektöründe iletişim; teknik doğruluk, diplomatik hassasiyet ve sıkı regülasyon gerektirir. Yanlış bir mesaj hem ihracat süreçlerini hem kurumsal itibarı hem de kritik ilişkileri etkileyebilir. Purple, bu sektörde yıllarca çalışarak özgün bir uzmanlık geliştirmiştir. DSEI, Eurosatory, IDEF ve diğer uluslararası savunma fuarlarında Türk markaları temsil ettik. Uluslararası alıcılar, hükümet paydaşları ve medya ile doğru mesajları doğru kanallardan ilettik.',
+    body: 'Savunma sektöründe iletişim; teknik doğruluk, diplomatik hassasiyet ve düzenleyici uyumluluk gerektirir. Yanlış bir mesaj hem ihracat süreçlerini hem kurumsal itibarı hem de kritik ilişkileri etkileyebilir. Purple, bu sektörde yıllarca çalışarak özgün bir uzmanlık geliştirmiştir. DSEI, Eurosatory, IDEF ve diğer uluslararası savunma fuarlarında Türk markaları temsil ettik. Uluslararası alıcılar, hükümet paydaşları ve medya ile doğru mesajları doğru kanallardan ilettik. Savunma sanayi iletişim ajansı yaklaşımıyla güven, teknik açıklık ve stratejik görünürlüğü birlikte yönetiyoruz.',
   },
   approach: [
     {
-      title: 'Pazar ve Paydaş Analizi',
+      title: 'Pazar ve paydaş analizi',
       description: 'Hedef pazarların regülatif ortamını, alıcı profillerini ve rekabetçi konumlanmayı analiz ediyoruz. Her pazar için özelleştirilmiş bir iletişim yaklaşımı geliştiriyoruz.',
     },
     {
-      title: 'Uluslararası İletişim Stratejisi',
+      title: 'Uluslararası iletişim stratejisi',
       description: 'İngilizce ve çok dilli iletişim materyalleri, kurumsal sunum dosyaları ve hedef pazara özel mesaj mimarisi hazırlıyoruz. Diplomatik duyarlılıkları ve ihracat kısıtlamalarını gözetiyor, mesajları buna göre yapılandırıyoruz.',
     },
     {
-      title: 'Fuar ve Etkinlik İletişimi',
-      description: 'Uluslararası savunma fuarları için stand konsepti, medya ilişkileri, B2B toplantı organizasyonu ve etkinlik sonrası takip süreçlerini yönetiyoruz.',
+      title: 'Fuar ve etkinlik iletişimi',
+      description: 'Uluslararası savunma fuarları için stand konsepti, medya ilişkileri, B2B toplantı organizasyonu ve etkinlik sonrası takip süreçlerini yönetiyoruz; bu süreçte marka görünürlüğü ile satış odaklı temas bütünleşik şekilde yürütülür.',
     },
     {
-      title: 'B2B Görünürlük ve İtibar Yönetimi',
+      title: 'B2B görünürlük ve itibarı yönetimi',
       description: 'Sektörel yayınlar, think-tank kuruluşları ve politika yapıcılarla ilişki geliştiriyor, markanızın uluslararası arenada güvenilir bir oyuncu olarak konumlanmasını sağlıyoruz.',
     },
   ],

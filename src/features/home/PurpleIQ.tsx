@@ -1,6 +1,6 @@
 'use client';
 
-import { type ChangeEvent, type FormEvent, useCallback, useEffect, useMemo, useState } from 'react';
+import { type ChangeEvent, type FormEvent, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { ArrowRight, CheckCircle2, X, Share2 } from 'lucide-react';
 import Link from 'next/link';
@@ -826,7 +826,7 @@ export function PurpleIQ() {
                 />
 
                 <p className="mt-4 text-xs leading-6 text-zinc-500">
-                  Not: Bu projede CRM/backend lead entegrasyonu tanımlı değil. Gönderim çıktısı e-posta taslağına hazırlanır.
+                  Not: Başvurunuz mevcut iletişim sistemi üzerinden ekibimize iletilir.
                 </p>
               </motion.div>
             </motion.div>
@@ -856,22 +856,38 @@ function ContactLeadForm({
     title: '',
   });
 
-  const [submitted, setSubmitted] = useState(false);
+  const [status, setStatus] = useState<'idle' | 'submitting' | 'success' | 'error'>('idle');
+  const isSubmittingRef = useRef(false);
 
   const onChange = (e: ChangeEvent<HTMLInputElement>) => {
     setForm((prev) => ({ ...prev, [e.target.name]: e.target.value }));
+    if (status === 'error') {
+      setStatus('idle');
+    }
   };
 
-  const onSubmit = (e: FormEvent) => {
+  const onSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
 
+    if (isSubmittingRef.current) {
+      return;
+    }
+
+    const name = form.fullName.trim();
+    const email = form.email.trim();
+
+    if (!name || !email) {
+      setStatus('error');
+      return;
+    }
+
     const date = new Date().toISOString();
-    const body = [
-      `Ad Soyad: ${form.fullName}`,
-      `Şirket: ${form.company}`,
-      `E-posta: ${form.email}`,
-      `Telefon: ${form.phone}`,
-      `Görev / Ünvan: ${form.title}`,
+    const message = [
+      `Ad Soyad: ${name}`,
+      `Şirket: ${form.company.trim() || '-'}`,
+      `E-posta: ${email}`,
+      `Telefon: ${form.phone.trim() || '-'}`,
+      `Görev / Ünvan: ${form.title.trim() || '-'}`,
       '',
       `Purple IQ: ${iqScore}`,
       `Önerilen Paket: ${recommendedPackage}`,
@@ -884,8 +900,33 @@ function ContactLeadForm({
       `Test Tarihi: ${date}`,
     ].join('\n');
 
-    window.location.href = `mailto:hello@purple.ist?subject=${encodeURIComponent('Purple IQ Görüşme Talebi')}&body=${encodeURIComponent(body)}`;
-    setSubmitted(true);
+    isSubmittingRef.current = true;
+    setStatus('submitting');
+
+    try {
+      const response = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          name,
+          company: form.company.trim(),
+          email,
+          phone: form.phone.trim(),
+          meetingType: 'Purple IQ Sonuç Görüşmesi',
+          message,
+        }),
+      });
+
+      if (!response.ok) {
+        throw new Error('Purple IQ başvurusu gönderilemedi.');
+      }
+
+      setStatus('success');
+    } catch {
+      setStatus('error');
+    } finally {
+      isSubmittingRef.current = false;
+    }
   };
 
   return (
@@ -951,14 +992,18 @@ function ContactLeadForm({
 
       <button
         type="submit"
+        disabled={status === 'submitting'}
         className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-5 py-3 text-sm font-medium text-zinc-950 transition-colors hover:bg-zinc-200"
       >
-        Gönder
+        {status === 'submitting' ? 'Gönderiliyor...' : 'Gönder'}
         <ArrowRight className="h-4 w-4" />
       </button>
 
-      {submitted && (
-        <p className="text-sm text-zinc-400">E-posta taslağınız hazırlandı. Gönderdikten sonra ekibimiz sizinle iletişime geçecektir.</p>
+      {status === 'success' && (
+        <p className="text-sm text-zinc-400">Başvurunuz alındı. En kısa sürede sizinle iletişime geçeceğiz.</p>
+      )}
+      {status === 'error' && (
+        <p className="text-sm text-red-300">Başvurunuz gönderilemedi. Lütfen bilgilerinizi kontrol edip tekrar deneyin.</p>
       )}
     </form>
   );

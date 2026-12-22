@@ -13,6 +13,7 @@ export const metadata: Metadata = {
     title: 'THE GRAND TARABYA – Marka İletişimi & Kreatif Çalışmalar | Purple',
     description:
       'The Grand Tarabya için hazırlanan ilan, sosyal medya, poster ve e-posta/newsletter tasarımlarından seçilmiş kreatif çalışmalar.',
+    url: 'https://purple.ist/case-studies/the-grand-tarabya',
     images: [{ url: '/images/og-image.png', width: 1200, height: 630, alt: 'THE GRAND TARABYA – Purple İletişim' }],
   },
   twitter: {
@@ -28,8 +29,8 @@ const caseStudyJsonLd = {
   '@type': 'Article',
   headline: 'THE GRAND TARABYA – Marka İletişimi & Kreatif Çalışmalar',
   description: 'The Grand Tarabya için hazırlanan ilan, sosyal medya, poster ve e-posta/newsletter tasarımlarından seçilmiş kreatif çalışmalar.',
-  author: { '@type': 'Organization', name: 'PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.', url: 'https://purple.ist' },
-  publisher: { '@type': 'Organization', name: 'Purple', logo: { '@type': 'ImageObject', url: 'https://purple.ist/images/purple-logo.png' } },
+  author: { '@type': 'Organization', '@id': 'https://purple.ist/#organization', name: 'Purple', legalName: 'PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.', url: 'https://purple.ist' },
+  publisher: { '@type': 'Organization', '@id': 'https://purple.ist/#organization', name: 'Purple', legalName: 'PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.', logo: { '@type': 'ImageObject', url: 'https://purple.ist/images/purple-logo.png' } },
   image: 'https://purple.ist/images/og-image.png',
   url: 'https://purple.ist/case-studies/the-grand-tarabya',
 };

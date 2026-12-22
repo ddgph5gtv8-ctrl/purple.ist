@@ -81,7 +81,7 @@ export function PerspektifListing() {
             {posts.map((post, index) => (
               <motion.article
                 key={post.href}
-                initial={{ opacity: 0, y: 18 }}
+                initial={false}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.45, delay: index * 0.08, ease: 'easeOut' }}
@@ -95,6 +95,7 @@ export function PerspektifListing() {
                     width={1600}
                     height={1000}
                     className="mb-6 aspect-[16/10] w-full rounded-[1rem] object-cover"
+                    loading="eager"
                     sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
                   />
                 ) : null}

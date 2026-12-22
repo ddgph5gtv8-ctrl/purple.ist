@@ -13,6 +13,7 @@ export const metadata: Metadata = {
     title: 'DÜĞÜN.COM – PR & Lider İletişimi | Purple',
     description:
       'Düğün.com için yürütülen PR ve lider iletişimi çalışmaları kapsamında, markanın ve yöneticilerinin doğru medya kanallarında görünürlüğünü güçlendiren iletişim çalışmaları gerçekleştirildi.',
+    url: 'https://purple.ist/case-studies/duguncom',
     images: [{ url: '/images/og-image.png', width: 1200, height: 630, alt: 'DÜĞÜN.COM – Purple İletişim' }],
   },
   twitter: {
@@ -28,8 +29,8 @@ const caseStudyJsonLd = {
   '@type': 'Article',
   headline: 'DÜĞÜN.COM – PR & Lider İletişimi',
   description: 'Düğün.com için yürütülen PR ve lider iletişimi çalışmaları kapsamında, markanın ve yöneticilerinin doğru medya kanallarında görünürlüğünü güçlendiren iletişim çalışmaları gerçekleştirildi.',
-  author: { '@type': 'Organization', name: 'PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.', url: 'https://purple.ist' },
-  publisher: { '@type': 'Organization', name: 'Purple', logo: { '@type': 'ImageObject', url: 'https://purple.ist/images/purple-logo.png' } },
+  author: { '@type': 'Organization', '@id': 'https://purple.ist/#organization', name: 'Purple', legalName: 'PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.', url: 'https://purple.ist' },
+  publisher: { '@type': 'Organization', '@id': 'https://purple.ist/#organization', name: 'Purple', legalName: 'PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.', logo: { '@type': 'ImageObject', url: 'https://purple.ist/images/purple-logo.png' } },
   image: 'https://purple.ist/images/og-image.png',
   url: 'https://purple.ist/case-studies/duguncom',
 };

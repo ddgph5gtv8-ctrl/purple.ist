@@ -81,7 +81,7 @@ function ContactInfo() {
       className="flex flex-col gap-8 rounded-[1.5rem] border border-white/10 bg-[#0d0d0d] p-8"
     >
       <div>
-        <h3 className="text-xl font-semibold tracking-[-0.02em] text-white">İletişim Bilgileri</h3>
+        <h2 className="text-xl font-semibold tracking-[-0.02em] text-white">İletişim Bilgileri</h2>
         <p className="mt-2 text-sm leading-6 text-zinc-500">
           Ofisimize gelin, bize yazın ya da arayın.
         </p>
@@ -144,7 +144,7 @@ function ContactInfo() {
       <div className="border-t border-white/10 pt-6">
         <p className="text-xs font-medium uppercase tracking-[0.2em] text-zinc-500">Sosyal Medya</p>
         <div className="mt-4 flex gap-3">
-          <SocialLink href="https://www.linkedin.com/company/71548333/admin/dashboard/" icon={Share2} label="LinkedIn" />
+          <SocialLink href="https://www.linkedin.com/company/71548333" icon={Share2} label="LinkedIn" />
           <SocialLink href="https://www.instagram.com/purple.ist1/" icon={Camera} label="Instagram" />
           <SocialLink href="https://www.youtube.com/@purplecreative1378" icon={Play} label="YouTube" />
         </div>
@@ -267,7 +267,7 @@ function ContactForm() {
         <FormError />
       ) : (
         <>
-          <h3 className="text-xl font-semibold tracking-[-0.02em] text-white">Projeni Kısaca Anlat.</h3>
+          <h2 className="text-xl font-semibold tracking-[-0.02em] text-white">Projeni Kısaca Anlat.</h2>
           <p className="mt-2 text-sm text-zinc-500">Formu doldur, sana en kısa sürede ulaşalım.</p>
 
           <form onSubmit={handleSubmit} className="mt-8 space-y-5" noValidate>
@@ -377,7 +377,7 @@ function FormSuccess() {
         <CheckCircle2 className="h-7 w-7 text-[#a855f7]" />
       </div>
       <div>
-        <h3 className="text-xl font-semibold text-white">Talebiniz alındı.</h3>
+        <h2 className="text-xl font-semibold text-white">Talebiniz alındı.</h2>
         <p className="mt-2 text-sm leading-6 text-zinc-400">
           En kısa sürede sizinle iletişime geçeceğiz.
         </p>
@@ -398,7 +398,7 @@ function FormError() {
         <CheckCircle2 className="h-7 w-7 text-red-400" />
       </div>
       <div>
-        <h3 className="text-xl font-semibold text-white">Talebiniz gönderilemedi.</h3>
+        <h2 className="text-xl font-semibold text-white">Talebiniz gönderilemedi.</h2>
         <p className="mt-2 text-sm leading-6 text-zinc-400">
           Lütfen tekrar deneyin.
         </p>
@@ -426,7 +426,7 @@ function ValueCards() {
               <div className="flex h-9 w-9 items-center justify-center rounded-full border border-[#a855f7]/30 bg-[#a855f7]/10">
                 <span className="text-sm font-semibold text-[#d8b4fe]">{String(index + 1).padStart(2, '0')}</span>
               </div>
-              <h3 className="mt-5 text-lg font-semibold tracking-[-0.02em] text-white">{card.title}</h3>
+              <h2 className="mt-5 text-lg font-semibold tracking-[-0.02em] text-white">{card.title}</h2>
               <p className="mt-3 text-sm leading-6 text-zinc-400">{card.description}</p>
             </motion.div>
           ))}

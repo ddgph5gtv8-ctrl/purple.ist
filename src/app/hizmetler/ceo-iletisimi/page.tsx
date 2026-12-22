@@ -1,5 +1,10 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 
+import { AssetImage } from '@/components/shared/AssetImage';
+import { Section } from '@/components/shared/Section';
+import { Badge } from '@/components/ui/badge';
+import { Heading } from '@/components/ui/heading';
 import { ServicePageTemplate, type ServicePageData } from '@/features/service/ServicePageTemplate';
 
 export const metadata: Metadata = {
@@ -25,11 +30,56 @@ const serviceJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Service',
   name: 'CEO ve LinkedIn İletişimi',
-  provider: { '@type': 'Organization', name: 'PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.', url: 'https://purple.ist' },
+  provider: { '@type': 'Organization', '@id': 'https://purple.ist/#organization', name: 'Purple', legalName: 'PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.', url: 'https://purple.ist' },
   description: 'CEO ve yönetici iletişimi, LinkedIn stratejisi ve fikir liderliği geliştirme.',
   areaServed: 'TR',
   serviceType: 'Executive Communications & LinkedIn Strategy',
 };
+
+const mediaReferenceItems = [
+  {
+    title: 'Fox TV',
+    subtitle: 'Düğün.com CEO iletişimi',
+    src: '/images/media-pr/duguncom-fox-tv-ceo-haber.png',
+    alt: 'Fox TV Düğün.com CEO iletişimi',
+  },
+  {
+    title: 'Eko Türk TV',
+    subtitle: 'Düğün.com',
+    src: '/images/media-pr/duguncom-eko-turk-tv-ozel-haber.jpeg',
+    alt: 'Eko Türk TV Düğün.com CEO röportajı',
+  },
+  {
+    title: 'Cüneyt Özdemir',
+    subtitle: 'Düğün.com',
+    src: '/images/media-pr/duguncom-cuneyt-ozdemir-konuk.png',
+    alt: 'Cüneyt Özdemir konuk olduğu Düğün.com CEO görünürlüğü',
+  },
+  {
+    title: 'Milliyet',
+    subtitle: 'ISS CEO Cavit Habib',
+    src: '/images/media-pr/milliyet-iss-turkiye-ceo-cavit-habib-ozel-haber.jpeg',
+    alt: 'Milliyet ISS CEO Cavit Habib özel haber',
+  },
+  {
+    title: 'Capital',
+    subtitle: 'ISS CEO Cavit Habib',
+    src: '/images/media-pr/iss-turkiye-ceo-cavit-habib-capital-dergi-ozel-haber.jpeg',
+    alt: 'Capital ISS CEO Cavit Habib özel haber',
+  },
+  {
+    title: 'Fortune Türkiye',
+    subtitle: 'ISS Group CEO',
+    src: '/images/media-pr/iss-group-ceo-fortune-dergisi-ozel-haber.png',
+    alt: 'Fortune Türkiye ISS Group CEO özel haber',
+  },
+  {
+    title: 'A Para',
+    subtitle: 'ISS özel haber',
+    src: '/images/media-pr/iss-a-para-ozel-haber-cal-smas.jpeg',
+    alt: 'A Para ISS özel haber',
+  },
+] as const;
 
 const data: ServicePageData = {
   hero: {
@@ -39,25 +89,25 @@ const data: ServicePageData = {
     cta: 'Liderlik İletişiminizi Konuşalım',
   },
   about: {
-    headline: 'CEO iletişimi neden bir kurumsal yatırımdır?',
-    body: 'Bir CEO\'nun dijital görünürlüğü, çalıştığı şirketin kurumsal güvenilirliğiyle doğrudan ilişkilidir. LinkedIn ve diğer profesyonel platformlarda düzenli, stratejik ve özgün içerik üreten liderler; potansiyel müşterilerin, iş ortaklarının ve yeteneklerin dikkatini çeker. Purple olarak CEO iletişimini yalnızca LinkedIn paylaşımı olarak görmüyor, bütüncül bir liderlik iletişim sistemi olarak tasarlıyoruz. Bu sistem; içerik stratejisi, platform yönetimi, medya ilişkileri ve kurumsal iletişimle entegre çalışır.',
+    headline: 'CEO iletişim ajansı olarak lider görünürlüğünü güçlendiriyoruz',
+    body: 'CEO iletişimi ve LinkedIn iletişimi, bir liderin kurumsal güven, fikir liderliği ve görünürlük kazanmasında etkili bir araçtır. Purple olarak CEO iletişim ajansı yaklaşımıyla liderlerin yalnızca profil görünürlüğünü değil; sektör içinde güven yaratan bir ses, itibar ve karar verici erişim düzeyini de oluşturuyoruz. Bu süreç, kurumsal iletişim, medya görünürlüğü ve fikir liderliği hedeflerini birlikte yönetir.',
   },
   approach: [
     {
-      title: 'Liderlik Profili ve Hedef Belirleme',
-      description: 'Liderin iletişim hedeflerini, güçlü yönlerini, sektördeki konumunu ve hedef kitlesini analiz ediyoruz. Her CEO için özgün bir iletişim kimliği oluşturuyoruz.',
+      title: 'CEO iletişim ajansı olarak hedef ve profili belirleme',
+      description: 'Liderin iletişim hedeflerini, güçlü yönlerini, sektördeki konumunu ve hedef kitlesini analiz ediyoruz. Her CEO için özgün bir iletişim kimliği, içerik çerçevesi ve görünürlük hedefi oluşturuyoruz.',
     },
     {
-      title: 'İçerik Stratejisi ve Yayın Takvimi',
-      description: 'Aylık içerik planı, tema belirleme ve yayın takvimi hazırlıyoruz. İçerikler; sektörel bakış açıları, kurumsal başarılar ve değer yaratan düşüncelerden oluşur.',
+      title: 'LinkedIn iletişimi ve fikir liderliği stratejisi',
+      description: 'Aylık içerik planı, tema belirleme ve yayın takvimi hazırlıyoruz. İçerikler; sektörel bakış açıları, kurumsal başarılar ve değer yaratan düşünceler üzerinden kurulur; böylece liderin sesi güven, uzmanlık ve erişilebilirlik kazanır.',
     },
     {
-      title: 'İçerik Üretimi ve Yönetimi',
-      description: 'AI destekli içerik üretim süreciyle hızlı, kaliteli ve özgün içerikler hazırlıyoruz. Editöryel gözden geçirme ve onay süreci liderin sesini ve bakış açısını korur.',
+      title: 'İçerik üretimi ve kurumsal iletişim uyumu',
+      description: 'AI destekli içerik üretim süreciyle hızlı, kaliteli ve özgün içerikler hazırlıyoruz. Editöryel gözden geçirme ve onay süreci liderin sesini korurken, kurumsal iletişim stratejisiyle bütünlük sağlar.',
     },
     {
-      title: 'Performans Takibi ve Optimizasyon',
-      description: 'Profil görüntüleme, etkileşim oranı, takipçi büyümesi ve ağ genişlemesi metriklerini düzenli raporluyor, stratejiyi sürekli optimize ediyoruz.',
+      title: 'Görünürlük takibi ve iletişim optimizasyonu',
+      description: 'Profil görüntüleme, etkileşim oranı, takipçi büyümesi ve ağ genişlemesi metriklerini düzenli raporluyor; stratejiyi sürekli iyileştirerek liderin profesyonel görünürlüğünü güçlendiriyoruz.',
     },
   ],
   capabilities: [
@@ -106,11 +156,59 @@ const data: ServicePageData = {
   ],
 };
 
+function MediaVisibilitySection() {
+  return (
+    <Section className="border-t border-white/10 bg-[#050505]">
+      <div className="mx-auto flex max-w-7xl flex-col gap-10 px-6 sm:px-8 lg:px-8">
+        <div className="max-w-3xl">
+          <Badge variant="primary">MEDYA GÖRÜNÜRLÜĞÜ</Badge>
+          <Heading as="h2" level="h2" className="mt-5">
+            CEO&apos;lar için medya görünürlüğü, LinkedIn ve lider iletişimi
+          </Heading>
+          <p className="mt-5 text-lg leading-8 text-zinc-400">
+            CEO&apos;ların medya görünürlüğünü, LinkedIn iletişimini ve fikir liderliğini bütüncül bir stratejiyle yönetiyoruz. Röportajlar,
+            basın yansımaları, LinkedIn içerik stratejisi ve lider odaklı iletişim çalışmalarıyla yöneticilerin uzmanlık alanlarında
+            görünürlüğünü, güvenilirliğini ve sektörel etkisini güçlendiriyoruz.
+          </p>
+          <div className="mt-6">
+            <Link href="/pr" className="inline-flex items-center gap-2 text-sm font-medium text-zinc-300 transition-colors hover:text-white">
+              PR ve medya çalışmalarını inceleyin
+            </Link>
+          </div>
+        </div>
+
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          {mediaReferenceItems.map((item) => (
+            <div key={item.title + item.subtitle} className="overflow-hidden rounded-[1.5rem] border border-white/10 bg-[#0d0d0d]">
+              <div className="overflow-hidden">
+                <AssetImage
+                  src={item.src}
+                  alt={item.alt}
+                  width={800}
+                  height={500}
+                  quality={80}
+                  loading="lazy"
+                  className="aspect-[16/10] w-full object-cover"
+                />
+              </div>
+              <div className="p-5">
+                <p className="text-[10px] uppercase tracking-[0.28em] text-zinc-500">{item.title}</p>
+                <h3 className="mt-3 text-base font-semibold tracking-[-0.02em] text-white">{item.subtitle}</h3>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </Section>
+  );
+}
+
 export default function CEOIletisimiPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }} />
       <ServicePageTemplate data={data} />
+      <MediaVisibilitySection />
     </>
   );
 }

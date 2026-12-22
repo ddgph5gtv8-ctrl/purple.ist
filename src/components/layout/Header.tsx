@@ -71,7 +71,7 @@ export function Header() {
       <header
         className={cn(
           'sticky top-0 z-50 border-b bg-white/95 text-zinc-950 transition-all duration-300 ease-out backdrop-blur supports-[backdrop-filter]:bg-white/80',
-          scrolled ? 'border-zinc-200 shadow-[0_8px_30px_rgba(0,0,0,0.08)]' : 'border-transparent shadow-none',
+          scrolled ? 'border-zinc-200 shadow-[0_4px_18px_rgba(17,17,17,0.06)]' : 'border-transparent shadow-none',
         )}
       >
         <div className="relative mx-auto flex h-[68px] max-w-[1440px] items-center justify-between px-6 sm:h-[70px] sm:px-8 lg:px-10">
@@ -243,4 +243,3 @@ export function Header() {
     </>
   );
 }
-

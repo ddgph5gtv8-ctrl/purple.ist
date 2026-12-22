@@ -3,6 +3,25 @@ import { Resend } from 'resend';
 
 const resend = process.env.RESEND_API_KEY ? new Resend(process.env.RESEND_API_KEY) : null;
 
+function escapeHtml(value: string) {
+  return value.replace(/[&<>"']/g, (character) => {
+    switch (character) {
+      case '&':
+        return '&amp;';
+      case '<':
+        return '&lt;';
+      case '>':
+        return '&gt;';
+      case '"':
+        return '&quot;';
+      case "'":
+        return '&#39;';
+      default:
+        return character;
+    }
+  });
+}
+
 function isValidEmail(value: string) {
   return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
 }
@@ -55,13 +74,13 @@ export async function POST(request: Request) {
       subject: 'Purple Web Form — Yeni İletişim Talebi',
       html: `
         <h3>Yeni bir iletişim talebi alındı.</h3>
-        <p><strong>Ad Soyad:</strong> ${name}</p>
-        <p><strong>Şirket:</strong> ${company || '-'}</p>
-        <p><strong>E-posta:</strong> ${email}</p>
-        <p><strong>Telefon:</strong> ${phone || '-'}</p>
-        <p><strong>Görüşme Türü:</strong> ${meetingType || '-'}</p>
+        <p><strong>Ad Soyad:</strong> ${escapeHtml(name)}</p>
+        <p><strong>Şirket:</strong> ${escapeHtml(company || '-')}</p>
+        <p><strong>E-posta:</strong> ${escapeHtml(email)}</p>
+        <p><strong>Telefon:</strong> ${escapeHtml(phone || '-')}</p>
+        <p><strong>Görüşme Türü:</strong> ${escapeHtml(meetingType || '-')}</p>
         <p><strong>Mesaj:</strong></p>
-        <p>${message.replace(/\n/g, '<br />')}</p>
+        <p>${escapeHtml(message).replace(/\n/g, '<br />')}</p>
       `,
       text: [
         'Yeni bir iletişim talebi alındı.',

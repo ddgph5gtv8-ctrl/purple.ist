@@ -7,7 +7,6 @@ import { ArrowRight, X } from 'lucide-react';
 
 import { Badge } from '@/components/ui/badge';
 import { Heading } from '@/components/ui/heading';
-import { Section } from '@/components/shared/Section';
 
 type MediaItem = {
   title: string;
@@ -47,17 +46,17 @@ function MediaImage({ src, alt, className, fallbackClassName }: MediaImageProps)
 
 const realMediaAssets = {
   aPara: 'iss-a-para-ozel-haber-cal-smas.jpeg',
-  foxTv: 'duguncom-fox-tv-ceo-haber.png',
-  kanalD: 'duguncom-kanal-d-haber.png',
+  foxTv: 'fox-tv-dugun-com-ceo-haber.png',
+  kanalD: 'kanal-d-ana-hber-dugun-com.png',
   ubmRotaforte: 'ubm-rotaforte-tv-yay-n.png',
-  ekoTurkTv: 'duguncom-eko-turk-tv-ozel-haber.jpeg',
-  cuneytOzdemir: 'duguncom-cuneyt-ozdemir-konuk.png',
+  ekoTurkTv: 'dugun-com-ceo-emek-k-rb-y-k-eko-turk-tv-ozel-haber-cal-smas.jpeg',
+  cuneytOzdemir: 'dugun-com-cuneyt-ozdemir-konuk.png',
   celticPress: 'celtic-pub-bas-n-bulusmas-etkinlik.png',
   milliyetIssCeo: 'milliyet-iss-turkiye-ceo-cavit-habib-ozel-haber.jpeg',
   dunyaGazetesi: 'iss-dunya-gazetesi-ozel-haber-cal-smas.png',
   hurriyet: 'loris-lansman-hurriyet.png',
   milliyetLoris: 'milliyet-gazetesi-loris-lansman-haber.png',
-  posta: 'duguncom-posta-gazetesi-haber.png',
+  posta: 'dugun-com-posta-gazetesi-haber.png',
   milliyetCeo: 'iss-turkiye-ceo-cavit-habib-ozel-haber-milliyet.jpeg',
   capital: 'capital-dergisi-iss-ik-ozel-haber.png',
   fortune: 'iss-group-ceo-fortune-dergisi-ozel-haber.png',
@@ -135,8 +134,7 @@ export function MediaPrPage() {
 
   return (
     <main className="bg-[#050505] text-white">
-      <Section className="pb-20 pt-20 md:pt-24">
-        <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-10">
+      <div className="mx-auto max-w-7xl px-6 pb-20 pt-20 sm:px-8 md:pt-24 lg:px-10">
           <motion.div
             initial={{ opacity: 0, y: 22 }}
             animate={{ opacity: 1, y: 0 }}
@@ -243,7 +241,6 @@ export function MediaPrPage() {
             </div>
           </motion.div>
         </div>
-      </Section>
 
       {selected && (
         <div

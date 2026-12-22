@@ -22,6 +22,7 @@ const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
 const organizationJsonLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
+  "@id": "https://purple.ist/#organization",
   name: "Purple",
   legalName: "PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.",
   alternateName: ["PRP", "purple.ist"],
@@ -78,7 +79,9 @@ const websiteJsonLd = {
   inLanguage: "tr-TR",
   publisher: {
     "@type": "Organization",
+    "@id": "https://purple.ist/#organization",
     name: "Purple",
+    legalName: "PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.",
     url: "https://purple.ist",
     logo: "https://purple.ist/images/purple-logo.png",
   },
@@ -93,6 +96,10 @@ export const metadata: Metadata = {
   },
   description:
     "Purple; stratejik iletişim, kurumsal PR, CEO iletişimi, savunma sanayi iletişimi, fuar iletişimi ve marka deneyimi alanlarında büyüme odaklı iletişim danışmanlığı sunar.",
+  other: {
+    "business-profile-verification":
+      "rbLvh8MBWBpGGRNedEqrq1o3DRi97Rr0J0KZAFYm86o",
+  },
   keywords: [
     "stratejik iletişim",
     "kurumsal PR",
