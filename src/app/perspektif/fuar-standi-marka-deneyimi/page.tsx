@@ -195,7 +195,7 @@ export default function FairExperienceArticlePage() {
 
               <div className="mt-8 rounded-[1.25rem] border border-white/10 bg-[#0d0d0d] p-7">
                 <h3 className="text-xl font-semibold tracking-[-0.01em] text-white">Purple ile projenizi konuşun.</h3>
-                <p className="mt-3 text-[1.02rem] leading-8 text-zinc-300">
+                <p className="mt-3 break-words text-[1.02rem] leading-8 text-zinc-300">
                   Önce
                   <Link href="/#work" className="ml-1 text-zinc-100 underline underline-offset-4 hover:text-white">
                     referanslarımızı

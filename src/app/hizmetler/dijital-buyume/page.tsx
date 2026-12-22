@@ -25,7 +25,7 @@ const serviceJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Service',
   name: 'Dijital Büyüme',
-  provider: { '@type': 'Organization', name: 'PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.', url: 'https://purple.ist' },
+  provider: { '@type': 'Organization', '@id': 'https://purple.ist/#organization', name: 'Purple', legalName: 'PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.', url: 'https://purple.ist' },
   description: 'Performans pazarlaması, AI destekli içerik üretimi ve dijital büyüme stratejileri.',
   areaServed: 'TR',
   serviceType: 'Digital Growth & Performance Marketing',
@@ -39,25 +39,25 @@ const data: ServicePageData = {
     cta: 'Dijital Büyüme Stratejinizi Konuşalım',
   },
   about: {
-    headline: 'Dijital büyüme nedir ve nereden başlar?',
-    body: 'Dijital büyüme; bir markanın dijital kanallardaki varlığını, etkisini ve ticari sonuçlarını sistematik biçimde artırma sürecidir. Bu süreç; içerik stratejisi, SEO, sosyal medya yönetimi, performans pazarlaması ve web deneyimini kapsar. Purple olarak dijital büyümeye yalnızca reklam bütçesi perspektifinden bakmıyoruz. Organik büyüme, içerik otoritesi ve marka güvenilirliği, ücretli büyümenin çok daha etkili çalışmasını sağlar. AI destekli üretim süreçlerimizle daha hızlı, daha çok ve daha kaliteli içerik üretirken insan yaratıcılığını ön planda tutuyoruz.',
+    headline: 'Dijital pazarlama ajansı olarak ölçülebilir büyüme kuruyoruz',
+    body: 'Dijital büyüme; bir markanın dijital kanallardaki varlığını, etkisini ve ticari sonuçlarını sistematik biçimde artırma sürecidir. Bu süreç; içerik stratejisi, SEO, sosyal medya yönetimi, performans pazarlaması ve web deneyimini kapsar. Purple olarak dijital pazarlama ajansı yaklaşımıyla organik görünürlük, ücretli performans ve içerik otoritesi arasında bilinçli bir denge kuruyoruz. Bu denge, kısa vadeli kampanya sonuçları kadar uzun vadeli güven ve marka değeri için de kritik öneme sahiptir.',
   },
   approach: [
     {
-      title: 'Dijital Varlık Analizi ve Strateji',
-      description: 'Mevcut dijital kanalları, içerik performansını, rakip konumlanmasını ve hedef kitle davranışlarını analiz ediyoruz. Veriye dayalı bir büyüme stratejisi hazırlıyoruz.',
+      title: 'Dijital pazarlama ajansı olarak varlık analizi ve strateji',
+      description: 'Mevcut dijital kanalları, içerik performansını, rakip konumlanmasını ve hedef kitle davranışlarını analiz ediyoruz. Veriye dayalı bir büyüme stratejisi hazırlıyoruz; böylece kanal seçimleri, içerik yaklaşımı ve bütçe dağılımı tutarlı şekilde ilerler.',
     },
     {
-      title: 'İçerik Stratejisi ve Üretimi',
-      description: 'SEO uyumlu, hedef kitleyle rezonans kuran ve marka sesini koruyan içerikler üretiyoruz. AI hızını insan editöryel kalitesiyle birleştiriyoruz.',
+      title: 'SEO ajansı yaklaşımıyla görünürlük ve içerik otoritesi',
+      description: 'SEO uyumlu, hedef kitleyle rezonans kuran ve marka sesini koruyan içerikler üretiyoruz. Organik görünürlük, arama niyeti ve içerik otoritesi, performans kampanyalarının da daha verimli çalışmasını sağlar.',
     },
     {
-      title: 'Kanal Yönetimi ve Dağıtım',
-      description: 'Her kanalın (web, LinkedIn, Instagram, YouTube, e-posta) kendine özgü dinamiklerini anlıyor, içerikleri platforma göre optimize ediyor ve düzenli olarak yayınlıyoruz.',
+      title: 'Performans pazarlaması ve kanal yönetimi',
+      description: 'Her kanalın (web, LinkedIn, Instagram, YouTube, e-posta) kendine özgü dinamiklerini anlıyor, içerikleri platforma göre optimize ediyor ve düzenli olarak yayınlıyoruz. Böylece bütçe, içerik ve kanal yönetimi tek bir sistem içinde çalışır.',
     },
     {
-      title: 'Performans Ölçümü ve Optimizasyon',
-      description: 'Haftalık ve aylık raporlarla büyüme metriklerini takip ediyor, ne işe yarayıp neyin çalışmadığını analiz ederek stratejiyi sürekli iyileştiriyoruz.',
+      title: 'Ölçüm, optimizasyon ve veri odaklı büyüme',
+      description: 'Haftalık ve aylık raporlarla büyüme metriklerini takip ediyor, ne işe yarayıp neyin çalışmadığını analiz ederek stratejiyi sürekli iyileştiriyoruz. Bu yaklaşım, kısa vadeli performansla uzun vadeli marka gücünü bir arada yönetmemizi sağlar.',
     },
   ],
   capabilities: [

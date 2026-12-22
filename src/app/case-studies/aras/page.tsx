@@ -13,6 +13,7 @@ export const metadata: Metadata = {
     title: 'ARAS KARGO - KahveArası Dijital Kurum İçi Yayın | Purple',
     description:
       'KahveArası dijital kurum içi yayın çalışmasıyla Aras Kargo için çalışan iletişimini düzenli ve okunabilir bir yapıya taşıdık.',
+    url: 'https://purple.ist/case-studies/aras',
     images: [{ url: '/images/projects/aras/hero.jpg', width: 1200, height: 630, alt: 'Aras Kargo KahveArası dijital yayın çalışması' }],
   },
   twitter: {
@@ -28,8 +29,8 @@ const caseStudyJsonLd = {
   '@type': 'Article',
   headline: 'ARAS KARGO - KahveArası Dijital Kurum İçi Yayın',
   description: 'Aras Kargo için hazırlanan KahveArası dijital kurum içi yayın çalışması.',
-  author: { '@type': 'Organization', name: 'PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.', url: 'https://purple.ist' },
-  publisher: { '@type': 'Organization', name: 'Purple', logo: { '@type': 'ImageObject', url: 'https://purple.ist/images/purple-logo.png' } },
+  author: { '@type': 'Organization', '@id': 'https://purple.ist/#organization', name: 'Purple', legalName: 'PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.', url: 'https://purple.ist' },
+  publisher: { '@type': 'Organization', '@id': 'https://purple.ist/#organization', name: 'Purple', legalName: 'PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.', logo: { '@type': 'ImageObject', url: 'https://purple.ist/images/purple-logo.png' } },
   image: 'https://purple.ist/images/projects/aras/hero.jpg',
   url: 'https://purple.ist/case-studies/aras',
 };
@@ -87,13 +88,13 @@ const arasData: CaseStudyData = {
       fit: 'contain',
     },
     {
-      src: '/images/projects/aras/kahvearasi%20dergi.png',
+      src: '/images/projects/aras/kahvearasi dergi.png',
       alt: 'KahveArası dijital kurum içi yayın örnek sayfası',
       caption: 'KahveArası yayın örneği',
       fit: 'contain',
     },
     {
-      src: '/images/projects/aras/ARAS%20DERGI.png',
+      src: '/images/projects/aras/ARAS DERGI.png',
       alt: 'Aras Kargo — KahveArası kurumsal yayının basılı uygulaması',
       caption: 'Aras Kargo — KahveArası Kurumsal Yayın',
       fit: 'contain',

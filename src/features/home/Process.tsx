@@ -5,7 +5,6 @@ import { motion } from 'motion/react';
 import { cardHover } from '@/lib/motion';
 import { Section } from '@/components/shared/Section';
 import { Badge } from '@/components/ui/badge';
-import { Heading } from '@/components/ui/heading';
 
 const steps = [
   {
@@ -38,11 +37,8 @@ export function Process() {
           className="max-w-3xl"
         >
           <Badge variant="primary">SÜRECİMİZ</Badge>
-          <Heading as="h2" level="h2" className="mt-5 text-balance">
-            Her iş ortaklığı aynı şekilde başlar.
-          </Heading>
           <p className="mt-5 max-w-2xl text-lg leading-8 text-zinc-400">
-            İletişim çalışmalarına başlamadan önce markanızı analiz ediyor, hedeflerinizi anlıyor ve size özel bir yol haritası oluşturuyoruz.
+            İletişim hedeflerinizi netleştirir, doğru soruları sorar ve size özel bir büyüme planı hazırlarız.
           </p>
         </motion.div>
 

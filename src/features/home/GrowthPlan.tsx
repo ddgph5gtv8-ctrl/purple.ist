@@ -20,7 +20,7 @@ const plans = [
       'Basılı ve dijital medya servisi',
       'Aylık iletişim raporu',
     ],
-    price: '50.000 TL + KDV / ay',
+    price: '70.000 TL + KDV / ay',
     href: '/buyume-plani/baslangic',
     cta: 'Paketi İncele →',
     highlight: false,
@@ -36,7 +36,7 @@ const plans = [
       'Proaktif medya ilişkileri',
       'CEO & LinkedIn iletişimi',
     ],
-    price: '90.000 TL + KDV / ay',
+    price: '120.000 TL + KDV / ay',
     href: '/buyume-plani/buyume',
     cta: 'Paketi İncele →',
     highlight: true,
@@ -52,14 +52,20 @@ const plans = [
       'İç iletişim & işveren markası',
       'Uluslararası marka iletişimi',
     ],
-    price: '150.000 TL + KDV\'den başlayan',
+    price: '200.000 TL + KDV / ay',
     href: '/buyume-plani/etki',
     cta: 'Paketi İncele →',
     highlight: false,
   },
 ];
 
-export function GrowthPlan() {
+type GrowthPlanProps = {
+  headingAs?: 'h1' | 'h2';
+};
+
+export function GrowthPlan({ headingAs = 'h2' }: GrowthPlanProps) {
+  const planHeadingAs = headingAs === 'h1' ? 'h2' : 'h3';
+
   return (
     <Section id="growth-plan" className="bg-[#050505] text-white">
       <div className="mx-auto flex max-w-7xl flex-col gap-12 px-6 sm:px-8 lg:px-8">
@@ -71,7 +77,7 @@ export function GrowthPlan() {
           className="max-w-3xl"
         >
           <Badge variant="primary">BÜYÜME PLANI</Badge>
-          <Heading as="h2" level="h2" className="mt-5 text-balance">
+          <Heading as={headingAs} level="h2" className="mt-5 text-balance">
             Size Uygun Büyüme Planı
           </Heading>
           <p className="mt-5 max-w-2xl text-lg leading-8 text-zinc-400">
@@ -96,7 +102,11 @@ export function GrowthPlan() {
                 </div>
               ) : null}
 
-              <h3 className="text-2xl font-semibold tracking-[-0.02em] text-white">{plan.name}</h3>
+              {planHeadingAs === 'h2' ? (
+                <h2 className="text-2xl font-semibold tracking-[-0.02em] text-white">{plan.name}</h2>
+              ) : (
+                <h3 className="text-2xl font-semibold tracking-[-0.02em] text-white">{plan.name}</h3>
+              )}
               <p className="mt-4 text-base leading-7 text-zinc-400">{plan.description}</p>
               <p className="mt-5 text-xl font-semibold tracking-[-0.02em] text-white">{plan.price}</p>
 
@@ -125,9 +135,15 @@ export function GrowthPlan() {
           transition={{ duration: 0.45, ease: 'easeOut' }}
           className="mx-auto flex max-w-3xl flex-col items-center rounded-[2rem] border border-white/10 bg-[#0d0d0d] px-8 py-10 text-center sm:px-10"
         >
-          <h3 className="text-2xl font-semibold tracking-[-0.02em] text-white sm:text-3xl">
-            Hangi planın size uygun olduğundan emin değil misiniz?
-          </h3>
+          {planHeadingAs === 'h2' ? (
+            <h2 className="text-2xl font-semibold tracking-[-0.02em] text-white sm:text-3xl">
+              Hangi planın size uygun olduğundan emin değil misiniz?
+            </h2>
+          ) : (
+            <h3 className="text-2xl font-semibold tracking-[-0.02em] text-white sm:text-3xl">
+              Hangi planın size uygun olduğundan emin değil misiniz?
+            </h3>
+          )}
           <p className="mt-4 max-w-2xl text-base leading-8 text-zinc-400">
             Purple IQ analizinizi tamamlayın, markanız için en doğru büyüme planını birlikte belirleyelim.
           </p>

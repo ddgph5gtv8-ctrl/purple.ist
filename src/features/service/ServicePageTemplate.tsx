@@ -42,7 +42,13 @@ export type ServicePageData = {
   }>;
 };
 
-export function ServicePageTemplate({ data }: { data: ServicePageData }) {
+export function ServicePageTemplate({
+  data,
+  showFinalCTA = true,
+}: {
+  data: ServicePageData;
+  showFinalCTA?: boolean;
+}) {
   return (
     <main className="bg-[#050505] text-white">
       <ServiceHero data={data} />
@@ -52,7 +58,7 @@ export function ServicePageTemplate({ data }: { data: ServicePageData }) {
       <WhyPurple data={data} />
       {(data.relatedCaseStudies?.length ?? 0) > 0 && <RelatedCaseStudies data={data} />}
       {(data.relatedArticles?.length ?? 0) > 0 && <RelatedArticles data={data} />}
-      <FinalCTA cta={data.hero.cta} />
+      {showFinalCTA && <FinalCTA cta={data.hero.cta} />}
     </main>
   );
 }
@@ -330,7 +336,7 @@ function RelatedArticles({ data }: { data: ServicePageData }) {
 
 /* ─── Final CTA ─────────────────────────────────────────────────────────────── */
 
-function FinalCTA({ cta }: { cta: string }) {
+export function FinalCTA({ cta }: { cta: string }) {
   return (
     <Section className="border-t border-white/10 bg-[#050505]">
       <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-8">

@@ -25,7 +25,7 @@ const serviceJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Service',
   name: 'Marka Stratejisi',
-  provider: { '@type': 'Organization', name: 'PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.', url: 'https://purple.ist' },
+  provider: { '@type': 'Organization', '@id': 'https://purple.ist/#organization', name: 'Purple', legalName: 'PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.', url: 'https://purple.ist' },
   description: 'Marka konumlandırma, mesaj mimarisi ve sürdürülebilir büyüme stratejileri.',
   areaServed: 'TR',
   serviceType: 'Brand Strategy Consulting',
@@ -39,24 +39,24 @@ const data: ServicePageData = {
     cta: 'Marka Stratejinizi Konuşalım',
   },
   about: {
-    headline: 'Marka stratejisi neden her şeyin temelidir?',
-    body: 'Marka stratejisi, bir şirketin kim olduğunu, kime hitap ettiğini ve rakiplerinden nasıl ayrıştığını tanımlayan temel çerçevedir. İletişim yatırımlarının karşılık vermesinin önündeki en büyük engel, genellikle strateji eksikliğidir. Purple olarak her iletişim çalışmasına önce strateji sorusunu sorarak başlıyoruz: Bu marka kimin için, ne için ve neden tercih edilmeli? Bu soruların net yanıtları olmadan üretilen içerik, tasarım ve PR çalışmaları uzun vadede etki yaratmaz.',
+    headline: 'Marka stratejisi, kurumsal güven ve farkındalık için yön veren çerçevedir',
+    body: 'Marka stratejisi, bir şirketin kim olduğunu, kime hitap ettiğini ve rakiplerinden nasıl ayrıştığını tanımlayan temel çerçevedir. İletişim yatırımlarının karşılık vermesinin önündeki en büyük engel, genellikle strateji eksikliğidir. Purple olarak her iletişim çalışmasına önce strateji sorusunu soruyoruz: Bu marka kimin için, ne için ve neden tercih edilmeli? Bu soruların net yanıtları olmadan üretilen içerik, tasarım ve PR çalışmaları uzun vadede etkili olmaz. Bu kapsamda marka konumlandırma, marka mimarisi ve iletişim dili birlikte ele alınır.',
   },
   approach: [
     {
-      title: 'Marka Analizi ve Pazar Araştırması',
+      title: 'Pazar ve rekabet analizi',
       description: 'Markanızın mevcut algısını, güçlü ve zayıf yönlerini, hedef kitlenizi ve rekabetçi ortamı derinlemesine analiz ediyoruz. Bu aşama, yanıltıcı varsayımlar yerine veriye dayalı kararlar almamızı sağlar.',
     },
     {
-      title: 'Konumlandırma ve Mesaj Mimarisi',
+      title: 'Marka konumlandırma ve mesaj mimarisi',
       description: 'Markanızın sektördeki özgün konumunu belirliyor, hedef kitleyle rezonans kuran bir mesaj hiyerarşisi oluşturuyoruz. Her mesaj, hem duygusal hem rasyonel bir zemine oturur.',
     },
     {
-      title: 'Marka Kimliği ve Görsel Dil',
+      title: 'Marka kimliği ve görsel dil',
       description: 'Stratejik konumlandırmayı görsel ve yazılı bir kimliğe dönüştürüyoruz. Marka sesi, ton rehberi, görsel kurallar ve kurumsal kimlik materyalleri bu sürecin çıktılarıdır.',
     },
     {
-      title: 'Büyüme Yol Haritası',
+      title: 'Büyüme yol haritası ve ölçülebilir etki',
       description: 'Stratejiyi eyleme dönüştüren, önceliklendirilebilir ve ölçülebilir bir büyüme planı hazırlıyoruz. Bu plan, tüm iletişim çalışmalarına yön veren canlı bir belge olarak yaşamaya devam eder.',
     },
   ],

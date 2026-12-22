@@ -31,7 +31,7 @@ export default function GrowthPlanPage() {
     <div className="flex min-h-screen flex-col bg-[#050505] text-white">
       <Header />
       <main id="main-content" className="flex-1">
-        <GrowthPlan />
+        <GrowthPlan headingAs="h1" />
       </main>
       <Footer />
     </div>

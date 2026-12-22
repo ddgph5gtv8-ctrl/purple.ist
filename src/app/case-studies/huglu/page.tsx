@@ -13,6 +13,7 @@ export const metadata: Metadata = {
     title: 'HUĞLU – Uçtan Uca Marka Dönüşümü | Purple',
     description:
       'Marka mimarisi, web sitesi, kreatif üretim ve uluslararası fuar iletişimi alanında 9 yıldır sürdürdüğümüz iş ortaklığı.',
+    url: 'https://purple.ist/case-studies/huglu',
     images: [{ url: '/images/og-image.png', width: 1200, height: 630, alt: 'HUĞLU – Purple İletişim' }],
   },
   twitter: {
@@ -28,8 +29,8 @@ const caseStudyJsonLd = {
   '@type': 'Article',
   headline: 'HUĞLU – Uçtan Uca Marka Dönüşümü',
   description: 'Marka mimarisi, web sitesi, kreatif üretim ve uluslararası fuar iletişimi alanlarında 9 yıldır sürdürdüğümüz iş ortaklığı.',
-  author: { '@type': 'Organization', name: 'PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.', url: 'https://purple.ist' },
-  publisher: { '@type': 'Organization', name: 'Purple', logo: { '@type': 'ImageObject', url: 'https://purple.ist/images/purple-logo.png' } },
+  author: { '@type': 'Organization', '@id': 'https://purple.ist/#organization', name: 'Purple', legalName: 'PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.', url: 'https://purple.ist' },
+  publisher: { '@type': 'Organization', '@id': 'https://purple.ist/#organization', name: 'Purple', legalName: 'PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.', logo: { '@type': 'ImageObject', url: 'https://purple.ist/images/purple-logo.png' } },
   image: 'https://purple.ist/images/og-image.png',
   url: 'https://purple.ist/case-studies/huglu',
 };
@@ -127,7 +128,7 @@ const hugluData: CaseStudyData = {
       client: 'ISS',
       title: 'Kurumsal iletişim, reklam ve işveren markası yönetimi',
       href: '/case-studies/iss',
-      image: '/images/projects/iss/secret%20cv%20o%CC%88du%CC%88l.png',
+      image: '/images/projects/iss/iss-secretcv-odul.png',
       duration: '10 Yıldır İş Ortağımız',
       services: ['PR', 'Kurumsal İletişim', 'Reklam', 'Sosyal Medya', 'Kreatif Tasarım', 'İşveren Markası'],
     },
@@ -153,4 +154,3 @@ export default function HugluCaseStudy() {
     </>
   );
 }
-

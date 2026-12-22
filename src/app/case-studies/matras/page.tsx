@@ -13,6 +13,7 @@ export const metadata: Metadata = {
     title: 'MATRAŞ - Marka İtibarı ve Pazarlama İletişimi | Purple',
     description:
       'Matraş için marka algısını ve itibarını güçlendiren pazarlama iletişimi çalışmalarımız.',
+    url: 'https://purple.ist/case-studies/matras',
     images: [{ url: 'data:image/svg+xml;charset=utf-8,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%271200%27 height=%27630%27 viewBox=%270 0 1200 630%27%3E%3Crect width=%271200%27 height=%27630%27 fill=%27%230b0b0d%27/%3E%3Crect x=%2760%27 y=%2750%27 width=%271080%27 height=%27530%27 rx=%2718%27 fill=%27%23111113%27 stroke=%27%23313131%27/%3E%3Ctext x=%27600%27 y=%27310%27 text-anchor=%27middle%27 fill=%27%23f4f4f5%27 font-size=%2760%27 font-family=%27Arial, Helvetica, sans-serif%27 font-weight=%27700%27%3EMATRA%C5%9E%3C/text%3E%3Ctext x=%27600%27 y=%27370%27 text-anchor=%27middle%27 fill=%27%23a1a1aa%27 font-size=%2724%27 font-family=%27Arial, Helvetica, sans-serif%27 letter-spacing=%276%27%3EMARKA %C4%B0T%C4%B0BARI %26 PAZARLAMA %C4%B0LET%C4%B0%C5%9E%C4%B0M%C4%B0%3C/text%3E%3C/svg%3E', width: 1200, height: 630, alt: 'MATRAŞ marka itibarı ve pazarlama iletişimi' }],
   },
   twitter: {
@@ -28,8 +29,8 @@ const caseStudyJsonLd = {
   '@type': 'Article',
   headline: 'MATRAŞ - Marka İtibarı ve Pazarlama İletişimi',
   description: 'Matraş için marka algısını ve itibarını güçlendiren pazarlama iletişimi çalışmalarımız.',
-  author: { '@type': 'Organization', name: 'PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.', url: 'https://purple.ist' },
-  publisher: { '@type': 'Organization', name: 'Purple', logo: { '@type': 'ImageObject', url: 'https://purple.ist/images/purple-logo.png' } },
+  author: { '@type': 'Organization', '@id': 'https://purple.ist/#organization', name: 'Purple', legalName: 'PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.', url: 'https://purple.ist' },
+  publisher: { '@type': 'Organization', '@id': 'https://purple.ist/#organization', name: 'Purple', legalName: 'PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.', logo: { '@type': 'ImageObject', url: 'https://purple.ist/images/purple-logo.png' } },
   image: 'https://purple.ist/images/purple-logo.png',
   url: 'https://purple.ist/case-studies/matras',
 };

@@ -4,20 +4,22 @@ import { AssetImage } from '@/components/shared/AssetImage';
 import { ServicePageTemplate, type ServicePageData } from '@/features/service/ServicePageTemplate';
 
 export const metadata: Metadata = {
-  title: 'Kurumsal İletişim ve PR – İtibar Yönetimi ve Medya İlişkileri',
+  title: 'Kurumsal İletişim & PR',
   description:
-    'Kurumsal PR, medya ilişkileri, kriz yönetimi ve itibar yönetimi alanlarında stratejik danışmanlık. Purple ile markanızın güvenilirliğini güçlendirin.',
+    'Kurumsal iletişim, itibar yönetimi ve PR ajansı hizmetleriyle markanızın güvenini ve görünürlüğünü güçlendiriyoruz.',
   alternates: { canonical: '/hizmetler/kurumsal-iletisim' },
   openGraph: {
-    title: 'Kurumsal İletişim ve PR | Purple İletişim',
-    description: 'Kurumsal PR, medya ilişkileri ve itibar yönetimi ile markanızın güvenilirliğini güçlendirin.',
+    title: 'Kurumsal İletişim & PR | Purple',
+    description:
+      'Kurumsal iletişim, itibar yönetimi ve PR ajansı hizmetleriyle markanızın güvenini ve görünürlüğünü güçlendiriyoruz.',
     url: 'https://purple.ist/hizmetler/kurumsal-iletisim',
-    images: [{ url: '/images/og-image.png', width: 1200, height: 630, alt: 'Kurumsal İletişim ve PR | Purple' }],
+    images: [{ url: '/images/og-image.png', width: 1200, height: 630, alt: 'Kurumsal İletişim & PR | Purple' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Kurumsal İletişim ve PR | Purple İletişim',
-    description: 'Kurumsal PR, medya ilişkileri ve itibar yönetimi ile markanızın güvenilirliğini güçlendirin.',
+    title: 'Kurumsal İletişim & PR | Purple',
+    description:
+      'Kurumsal iletişim, itibar yönetimi ve PR ajansı hizmetleriyle markanızın güvenini ve görünürlüğünü güçlendiriyoruz.',
     images: ['/images/og-image.png'],
   },
 };
@@ -26,53 +28,51 @@ const serviceJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Service',
   name: 'Kurumsal İletişim ve PR',
-  provider: { '@type': 'Organization', name: 'PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.', url: 'https://purple.ist' },
+  provider: { '@type': 'Organization', '@id': 'https://purple.ist/#organization', name: 'Purple', legalName: 'PRP İletişim ve Reklam Hiz. Tic. Ltd. Şti.', url: 'https://purple.ist' },
   description: 'Kurumsal iletişim, PR, medya ilişkileri ve kriz yönetimi.',
   areaServed: 'TR',
   serviceType: 'Corporate Communications & PR',
 };
 
-const makeMediaPath = (filename: string) => `/images/media-pr/${encodeURIComponent(filename)}`;
-
 const mediaGallery = [
   {
     title: 'A Para',
-    src: makeMediaPath('ISS - A Para Özel Haber Çalışması.jpeg'),
+    src: '/images/media-pr/iss-a-para-ozel-haber-cal-smas.jpeg',
     alt: 'ISS A Para özel haber çalışması',
   },
   {
     title: 'Fox TV',
-    src: makeMediaPath('Fox TV_Düğün.com ceo Haber.PNG'),
+    src: '/images/media-pr/fox-tv-dugun-com-ceo-haber.png',
     alt: 'Fox TV Düğün.com CEO haber çalışması',
   },
   {
     title: 'Kanal D',
-    src: makeMediaPath('Kanal D Ana hber_düğün.com.PNG'),
+    src: '/images/media-pr/kanal-d-ana-hber-dugun-com.png',
     alt: 'Kanal D Düğün.com haber çalışması',
   },
   {
     title: 'Cüneyt Özdemir',
-    src: makeMediaPath('düğün.com Cüneyt Özdemir Konuk.PNG'),
+    src: '/images/media-pr/dugun-com-cuneyt-ozdemir-konuk.png',
     alt: 'Düğün.com Cüneyt Özdemir konuk çalışması',
   },
   {
     title: 'Capital',
-    src: makeMediaPath('Capital Dergisi ISS İK Özel Haber.PNG'),
+    src: '/images/media-pr/capital-dergisi-iss-ik-ozel-haber.png',
     alt: 'Capital Dergisi ISS özel haber çalışması',
   },
   {
     title: 'Milliyet',
-    src: makeMediaPath('Milliyet_ ISS Türkiye CEO Cavit Habib Özel Haber.jpeg'),
+    src: '/images/media-pr/milliyet-iss-turkiye-ceo-cavit-habib-ozel-haber.jpeg',
     alt: 'Milliyet ISS CEO Cavit Habib özel haber',
   },
   {
     title: 'InStyle',
-    src: makeMediaPath('Reis Kuyumculuk Instyle Dergi HABER .PNG'),
+    src: '/images/media-pr/reis-kuyumculuk-instyle-dergi-haber.png',
     alt: 'Reis Kuyumculuk InStyle haber çalışması',
   },
   {
     title: 'Fortune Türkiye',
-    src: makeMediaPath('ISS Group CEO Fortune Dergisi Özel Haber.PNG'),
+    src: '/images/media-pr/iss-group-ceo-fortune-dergisi-ozel-haber.png',
     alt: 'ISS Group CEO Fortune Dergisi özel haber',
   },
 ];
@@ -82,28 +82,28 @@ const data: ServicePageData = {
     badge: 'KURUMSAL İLETİŞİM & PR',
     title: 'İtibarınız En Değerli Kurumsal Varlığınızdır.',
     tagline: 'Bir kriz anında ne söyleyeceğiniz değil, kriz öncesinde nasıl bir itibar inşa ettiğiniz belirleyicidir. Kurumsal iletişim, reaktif değil proaktif bir disiplindir.',
-    cta: 'İletişim Stratejinizi Konuşalım',
+    cta: 'Kurumsal iletişim ve PR stratejiniz için görüşelim',
   },
   about: {
-    headline: 'Kurumsal iletişim nedir ve neden kritiktir?',
-    body: 'Kurumsal iletişim; bir organizasyonun paydaşlarıyla kurduğu her temas noktasını kapsayan stratejik bir disiplindir. Medya ilişkilerinden kriz yönetimine, iç iletişimden sponsor ilişkilerine kadar geniş bir yelpazeyi içerir. Purple olarak kurumsal iletişimi yalnızca basın bülteni göndermek olarak görmüyoruz. İletişim yönetimi, markanın itibarını uzun vadede inşa eden ve koruma altına alan sistematik bir süreçtir. Bu süreç; doğru mesajları, doğru kanallar aracılığıyla, doğru zamanda doğru kitlelere iletmekle başlar.',
+    headline: 'Kurumsal iletişim ajansı olarak itibar ve güven inşa ediyoruz',
+    body: 'Kurumsal iletişim, yalnızca haber alma değil; paydaş güveni, itibar ve sürdürülebilir marka değeri üretir. Purple olarak kurumsal iletişim ajansı yaklaşımıyla markanızın güvenini koruyan ve güçlendiren stratejiler geliştiriyoruz. Medya ilişkilerinden kriz yönetimine, iç iletişimden paydaş iletişimine kadar her temas noktasında mesaj tutarlılığı ve güven inşa ederiz.',
   },
   approach: [
     {
-      title: 'Paydaş Haritası ve İletişim Analizi',
-      description: 'Markanızla ilgili tüm paydaşları (medya, yatırımcılar, çalışanlar, müşteriler, kamuoyu) ve mevcut algıyı haritalandırıyoruz. Her paydaş grubu için farklı mesaj katmanları geliştiriyoruz.',
+      title: 'İtibar yönetimi ve paydaş iletişimi',
+      description: 'Markanızla ilgili tüm paydaşları (medya, yatırımcılar, çalışanlar, müşteriler, kamuoyu) ve mevcut algıyı haritalandırıyoruz. Her grup için doğru iletişim dili, doğru içerik ve doğru zamanlamayı oluşturuyoruz.',
     },
     {
-      title: 'Proaktif Medya İlişkileri',
-      description: 'Sektör editörleri, gazeteciler ve yayın organlarıyla uzun vadeli ilişkiler kuruyoruz. Yalnızca haber dönemlerinde değil, sessiz dönemlerde de markanızı gündemde tutuyoruz.',
+      title: 'PR ajansı hizmetleri: görünürlük, güven ve sürdürülebilir etki',
+      description: 'Doğru PR ajansı çalışması yalnızca medya görünürlüğü oluşturmaz; markanın değerini, güvenini ve sektördeki konumunu güçlendirir. Medya ilişkileri, kurumsal anlatı ve iletişim planlaması tek bir çatı altında yürütülür.',
     },
     {
-      title: 'Kriz İletişimi Hazırlığı',
-      description: 'Olası kriz senaryolarını önceden değerlendiriyor, yanıt protokolleri ve kriz iletişim kitabı hazırlıyoruz. Kriz anında kaybedilen değeri, hazırlıklı olmak minimuma indirir.',
+      title: 'Kriz iletişimi, stratejik anlatı ve sürdürülebilir görünürlük',
+      description: 'Bir marka kriz anında ne söylediği kadar, kriz öncesinde nasıl hazırlık yaptığının da ayrımını ortaya koyar. Stratejik iletişim, güvenli mesaj yönetimi ve itibar koruma süreçleriyle kurumların dayanıklılığını güçlendirir.',
     },
     {
-      title: 'Sürekli İzleme ve Raporlama',
-      description: 'Medya takibi, sosyal dinleme ve itibar ölçümü araçlarıyla iletişimin etkisini düzenli raporluyoruz. Veriye dayalı kararlarla stratejiyi sürekli optimize ediyoruz.',
+      title: 'Sürekli izleme ve yönetişim',
+      description: 'Medya takibi, sosyal dinleme ve itibar ölçümü araçlarıyla iletişimin etkisini düzenli raporluyoruz. Veriye dayalı kararlarla stratejiyi sürdürülebilir şekilde optimize ediyoruz.',
     },
   ],
   capabilities: [
@@ -148,8 +148,8 @@ const data: ServicePageData = {
     {
       client: 'DÜĞÜN.COM',
       title: 'Marka görünürlüğünü güçlendiren PR yönetimi',
-      href: '#contact',
-      image: '/images/projects/duguncom/duguncom-kanal-d.png',
+      href: '/case-studies/duguncom',
+      image: '/images/media-pr/kanal-d-ana-hber-dugun-com.png',
       duration: '3 Yıl İş Ortağımız',
       services: ['Kurumsal PR', 'Basın İletişimi', 'Medya İlişkileri'],
     },

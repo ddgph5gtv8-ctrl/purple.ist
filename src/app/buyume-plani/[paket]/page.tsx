@@ -11,7 +11,7 @@ const packageItems = {
   baslangic: {
     name: 'Purple Başlangıç',
     promise: 'İletişim düzeninizi kurun.',
-    price: '50.000 TL + KDV / ay',
+    price: '70.000 TL + KDV / ay',
     hizmetKapsami: [
       'Haber & veri madenciliği',
       'Basılı ve dijital medya servisi',
@@ -27,7 +27,7 @@ const packageItems = {
   buyume: {
     name: 'Purple Büyüme',
     promise: 'Görünürlüğünüzü ve lider iletişiminizi büyütün.',
-    price: '90.000 TL + KDV / ay',
+    price: '120.000 TL + KDV / ay',
     hizmetKapsami: [
       'İçerik stratejisi ve performans değerlendirmesi',
       'Proaktif medya ilişkileri ve özel haber çalışmaları',
@@ -45,7 +45,7 @@ const packageItems = {
   etki: {
     name: 'Purple Etki',
     promise: 'Markanızın tüm iletişim temas noktalarını tek bir strateji altında yönetin.',
-    price: '150.000 TL + KDV\'den başlayan',
+    price: '200.000 TL + KDV / ay',
     hizmetKapsami: [
       'İletişim stratejisi ve marka konumlandırmasının iletişime aktarılması',
       'Stratejik PR, medya ilişkileri ve itibar yönetimi',
