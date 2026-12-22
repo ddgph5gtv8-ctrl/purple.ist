@@ -211,7 +211,7 @@ const packageData: Record<PackageKey, {
 }> = {
   baslangic: {
     title: 'PURPLE BAŞLANGIÇ',
-    price: '50.000 TL + KDV / ay',
+    price: '70.000 TL + KDV / ay',
     promise: 'İletişim düzeninizi kurun.',
     scope: [
       '8 sosyal medya içeriği / ay',
@@ -227,7 +227,7 @@ const packageData: Record<PackageKey, {
   },
   buyume: {
     title: 'PURPLE BÜYÜME',
-    price: '90.000 TL + KDV / ay',
+    price: '120.000 TL + KDV / ay',
     promise: 'Görünürlüğünüzü ve lider iletişiminizi büyütün.',
     scope: [
       '12 sosyal medya içeriği / ay',
@@ -246,7 +246,7 @@ const packageData: Record<PackageKey, {
   },
   etki: {
     title: 'PURPLE ETKİ',
-    price: '150.000 TL + KDV\'den başlayan',
+    price: '200.000 TL + KDV / ay',
     promise: 'Markanızın tüm iletişim temas noktalarını tek bir strateji altında yönetin.',
     scope: [
       'İletişim stratejisi',

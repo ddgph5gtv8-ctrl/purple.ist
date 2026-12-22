@@ -10,7 +10,6 @@ import { buttonVariants } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 
 const navItems = [
-  { label: 'Ana Sayfa', href: '/' },
   { label: 'Purple IQ', href: '/#purple-iq' },
   { label: 'Referanslarımız', href: '/#work' },
   { label: 'Uzmanlık Alanlarımız', href: '/#services' },
