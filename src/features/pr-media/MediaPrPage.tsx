@@ -24,30 +24,51 @@ type SectionGroup = {
   items: MediaItem[];
 };
 
+type MediaImageProps = {
+  src: string;
+  alt: string;
+  className: string;
+  fallbackClassName: string;
+};
+
+function MediaImage({ src, alt, className, fallbackClassName }: MediaImageProps) {
+  const [hasError, setHasError] = useState(false);
+
+  if (hasError) {
+    return (
+      <div role="img" aria-label={`${alt} yüklenemedi`} className={fallbackClassName}>
+        Görsel şu anda yüklenemiyor.
+      </div>
+    );
+  }
+
+  return <img src={src} alt={alt} className={className} onError={() => setHasError(true)} />;
+}
+
 const realMediaAssets = {
   aPara: 'iss-a-para-ozel-haber-cal-smas.jpeg',
   foxTv: 'duguncom-fox-tv-ceo-haber.png',
   kanalD: 'duguncom-kanal-d-haber.png',
-  ubmRotaforte: 'UBM Rotaforte TV Yayın.PNG',
+  ubmRotaforte: 'ubm-rotaforte-tv-yay-n.png',
   ekoTurkTv: 'duguncom-eko-turk-tv-ozel-haber.jpeg',
   cuneytOzdemir: 'duguncom-cuneyt-ozdemir-konuk.png',
-  celticPress: 'Celtic PUB Basın Buluşması Etkinlik.PNG',
+  celticPress: 'celtic-pub-bas-n-bulusmas-etkinlik.png',
   milliyetIssCeo: 'milliyet-iss-turkiye-ceo-cavit-habib-ozel-haber.jpeg',
-  dunyaGazetesi: 'ISS _ Dünya Gazetesi Özel Haber Çalışması.PNG',
-  hurriyet: 'Loris Lansman Hürriyet.PNG',
-  milliyetLoris: 'Milliyet Gazetesi Loris Lansman Haber.PNG',
+  dunyaGazetesi: 'iss-dunya-gazetesi-ozel-haber-cal-smas.png',
+  hurriyet: 'loris-lansman-hurriyet.png',
+  milliyetLoris: 'milliyet-gazetesi-loris-lansman-haber.png',
   posta: 'duguncom-posta-gazetesi-haber.png',
   milliyetCeo: 'iss-turkiye-ceo-cavit-habib-ozel-haber-milliyet.jpeg',
-  capital: 'Capital Dergisi ISS İK Özel Haber.PNG',
-  fortune: 'ISS Group CEO Fortune Dergisi Özel Haber.PNG',
+  capital: 'capital-dergisi-iss-ik-ozel-haber.png',
+  fortune: 'iss-group-ceo-fortune-dergisi-ozel-haber.png',
   ekonomist: 'iss-cinsiyetsiz-isler-haber-calismasi-ekonomist-dergisi.jpeg',
   headHunter: 'head-hunter-iss-ik-ozel-haber-cal-smas.jpeg',
-  inStyle: 'Reis Kuyumculuk Instyle Dergi HABER .PNG',
+  inStyle: 'reis-kuyumculuk-instyle-dergi-haber.png',
   parekende: 'loris-lansman-parekende-dergisi-ozel-haber.jpeg',
   capitalCeo: 'iss-turkiye-ceo-cavit-habib-capital-dergi-ozel-haber.jpeg',
 } as const;
 
-const toAsset = (filename: string) => `/images/media-pr/${encodeURIComponent(filename)}`;
+const toAsset = (filename: string) => `/images/media-pr/${filename}`;
 
 const sectionGroups: SectionGroup[] = [
   {
@@ -175,10 +196,11 @@ export function MediaPrPage() {
                       className="group block w-full overflow-hidden rounded-[1.4rem] border border-white/10 bg-[#0d0d0d] text-left shadow-[0_14px_44px_rgba(0,0,0,0.22)] transition-all duration-[230ms] hover:-translate-y-0.5 hover:border-white/20 hover:shadow-[0_24px_60px_rgba(0,0,0,0.38)]"
                     >
                       <div className="relative aspect-[4/3] overflow-hidden bg-white">
-                        <img
+                        <MediaImage
                           src={item.src}
                           alt={item.alt}
                           className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-[1.015]"
+                          fallbackClassName="flex h-full w-full items-center justify-center bg-zinc-100 px-6 text-center text-sm text-zinc-500"
                         />
                         <div className="absolute inset-x-0 top-0 h-20 bg-gradient-to-b from-black/10 to-transparent" />
                         <div className="absolute inset-x-0 bottom-0 flex items-center justify-between bg-gradient-to-t from-black/60 to-transparent p-3 text-white">
@@ -241,10 +263,11 @@ export function MediaPrPage() {
             </button>
 
             <div className="bg-[#f7f7f5]">
-              <img
+              <MediaImage
                 src={selected.src}
                 alt={selected.alt}
                 className="max-h-[82vh] w-full object-contain"
+                fallbackClassName="flex min-h-[30vh] w-full items-center justify-center px-8 py-16 text-center text-sm text-zinc-500"
               />
             </div>
 

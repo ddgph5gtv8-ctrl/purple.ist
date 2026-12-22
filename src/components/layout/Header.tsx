@@ -15,6 +15,7 @@ const navItems = [
   { label: 'Uzmanlık Alanlarımız', href: '/#services' },
   { label: 'Büyüme Planı', href: '/#growth-plan' },
   { label: 'Perspektif', href: '/#purple-perspective' },
+  { label: 'SSS', href: '/sss' },
   { label: 'İletişim', href: '/contact' },
 ];
 
